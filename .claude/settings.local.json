@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(xargs:*)",
+      "Bash(chmod:*)",
+      "Bash(echo '{\"\"\"\"transcript_path\"\"\"\": \"\"\"\"'$HOME'/.claude/projects/-Users-swq-coding-lltj/-Users-swq-coding-lltj/abc123/transcript.jsonl\"\"\"\", \"\"\"\"cwd\"\"\"\": \"\"\"\"/Users/swq/coding/lltj\"\"\"\"}')",
+      "Bash(python3:*)",
+      "Bash(echo:*)",
+      "Bash(grep:*)",
+      "Bash(:)",
+      "Bash(~/.claude/hooks/token_usage.log)"
+    ]
+  }
+}
